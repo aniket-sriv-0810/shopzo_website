@@ -8,7 +8,7 @@
     "test": "test"
   },
   "scripts": {
-    "start": "nodemon index.js"
+    "start": "node init && nodemon index.js"
   },
   "repository": {
     "type": "git",
